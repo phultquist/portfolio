@@ -141,16 +141,27 @@ export async function getStaticProps() {
       }
     `,
   });
+
+  const metadata = data.allMeta?.[0] || {
+    github: { url: "" },
+    twitter: { url: "" },
+    linkedin: { url: "" },
+    skills: [],
+    technologies: [],
+  };
+  const proudProjects =
+    data.allFormat.find((f) => f.slug?.current == "proud-work")?.projects || [];
+  const resumeProjects =
+    data.allFormat.find((f) => f.slug?.current == "resume")?.projects || [];
+  const portfolioProjects =
+    data.allFormat.find((f) => f.slug?.current == "portfolio")?.projects?.slice(0, 4) || [];
+
   return {
     props: {
-      metadata: data.allMeta[0],
-      proudProjects: data.allFormat.find((f) => f.slug?.current == "proud-work")
-        .projects,
-      resumeProjects: data.allFormat.find((f) => f.slug?.current == "resume")
-        .projects,
-      portfolioProjects: data.allFormat
-        .find((f) => f.slug?.current == "portfolio")
-        ?.projects.slice(0, 4),
+      metadata,
+      proudProjects,
+      resumeProjects,
+      portfolioProjects,
     },
   };
 }

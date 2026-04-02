@@ -55,10 +55,25 @@ export async function getStaticProps() {
           }
         `,
   });
+
+  const metadata = data.allMeta?.[0] || {
+    phone: "",
+    github: { url: "" },
+    linkedin: { url: "" },
+    twitter: { url: "" },
+    skills: [],
+    technologies: [],
+  };
+  const resume = data.allFormat?.[0] || {
+    experiences: [],
+    projects: [],
+    educations: [],
+  };
+
   return {
     props: {
-      metadata: data.allMeta[0],
-      resume: data.allFormat[0],
+      metadata,
+      resume,
     },
   };
 }
