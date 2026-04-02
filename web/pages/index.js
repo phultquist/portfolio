@@ -33,7 +33,7 @@ export default function Home() {
         >
           patrick.app
         </h1>
-        <p className="text-white text-lg">
+        <div className="flex flex-wrap gap-x-6 gap-y-2 text-white text-lg">
           <a
             href="https://x.com/_patrickhult"
             target="_blank"
@@ -42,7 +42,13 @@ export default function Home() {
           >
             X / Twitter
           </a>
-        </p>
+          <a
+            href="mailto:hi@patrick.app"
+            className="underline underline-offset-4 hover:opacity-80 transition-opacity"
+          >
+            Email
+          </a>
+        </div>
       </section>
     </div>
   );
