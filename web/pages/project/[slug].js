@@ -35,6 +35,7 @@ export default function Component({ project, metadata }) {
                     height={modalImage.asset.metadata.dimensions.height}
                     loader={() => modalImage.asset.url}
                     src={modalImage.asset.url}
+                    alt={`${project.title} image`}
                   />
                 ) : null}
               </div>
@@ -81,6 +82,7 @@ export default function Component({ project, metadata }) {
                   const src = image.asset.url;
                   return (
                     <div
+                      key={src}
                       onClick={() => {
                         setModalImage(image);
                         setModalShown(true);

@@ -25,7 +25,7 @@ export default function Home({ metadata, proudProjects, portfolioProjects }) {
       <Navbar />
       <div className="flex flex-col align-middle h-96 container mx-auto max-w-screen-lg px-10">
         <main className="flex flex-1 flex-col justify-center items-left">
-          <h1 className="text-5xl mb-4">Hello, I'm Patrick</h1>
+          <h1 className="text-5xl mb-4">Hello, I&apos;m Patrick</h1>
 
           <div className={"flex flex-row"}>
             <FloatingIcon glyph="github" size={45} href={metadata.github.url} />
@@ -52,7 +52,7 @@ export default function Home({ metadata, proudProjects, portfolioProjects }) {
       </div>
       <div className="bg-gray-200">
         <div className={"max-w-screen-lg mx-auto py-10 px-10"}>
-          <h2 className="section">Work I'm proud of</h2>
+          <h2 className="section">Work I&apos;m proud of</h2>
           <div className="flex flex-wrap -mx-3">
             {proudProjects.map((project, i) => {
               const image = project.images ? project.images[0].asset.url : "";
@@ -82,7 +82,7 @@ export default function Home({ metadata, proudProjects, portfolioProjects }) {
           <div className="w-40 h-40 mx-0 mt-10 md:mt-0 md:mx-10 relative flex-none rounded-2xl overflow-hidden">
             <Image
               src="/image.jpg"
-              href="Picture of me"
+              alt="Picture of Patrick"
               layout="fill"
               className="object-cover"
             />
@@ -154,4 +154,3 @@ export async function getStaticProps() {
     },
   };
 }
-

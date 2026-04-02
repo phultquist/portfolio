@@ -33,6 +33,16 @@ export default function Home() {
         >
           patrick.app
         </h1>
+        <p className="text-white text-lg">
+          <a
+            href="https://x.com/_patrickhult"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-4 hover:opacity-80 transition-opacity"
+          >
+            X / Twitter
+          </a>
+        </p>
       </section>
     </div>
   );

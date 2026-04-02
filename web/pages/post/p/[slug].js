@@ -1,6 +1,7 @@
 import { Post } from "../../../components";
 import absoluteUrl from "next-absolute-url";
 import Head from "next/head";
+import Link from "next/link";
 export default function PostPage({ post }) {
   return (
     <>
@@ -12,7 +13,9 @@ export default function PostPage({ post }) {
         <div className="w-screen h-screen bg-gray-100 flex justify-center items-center">
           <p className="font-medium text-gray-500 text-center">
             {post.message} <br/><br/>
-            <a href="/" className="text-sm font-normal">Go Home</a>
+            <Link href="/">
+              <a className="text-sm font-normal">Go Home</a>
+            </Link>
           </p>
         </div>
       ) : (
